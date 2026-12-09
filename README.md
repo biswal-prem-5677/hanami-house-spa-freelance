@@ -2,6 +2,8 @@
 
 Designed and built by Prem Biswal ([github.com/biswal-prem-5677](https://github.com/biswal-prem-5677)).
 
+Live demo: https://biswal-prem-5677.github.io/hanami-house-spa-freelance/ (demo mode: no backend, so accounts, bookings and reviews are saved in the visitor's browser and no payment is taken).
+
 Cherry blossom day spa and med spa site with a working booking backend. Demo business: all names, prices and reviews are fictional.
 
 ## Run it

@@ -3,7 +3,7 @@ import datetime,sys
 R=[];E=[]
 import os,tempfile
 T=tempfile.gettempdir()
-URL='file://'+os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','index.html'))
+URL=os.environ.get('E2E_URL') or ('file://'+os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','index.html')))
 tom=(datetime.date.today()+datetime.timedelta(days=2)).isoformat()
 def run(pg,name,fn):
     try:

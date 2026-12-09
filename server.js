@@ -1,4 +1,4 @@
-// Hanami House Spa backend: zero dependencies, Node 18+. Run: node server.js
+// Hanami House Spa backend by Prem Biswal: zero dependencies, Node 18+. Run: node server.js
 const http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto'),HH=require('./core.js');
 const PORT=process.env.PORT||3000,BASE=process.env.BASE_URL||'http://localhost:'+PORT,SK=process.env.STRIPE_SECRET_KEY||'',WH=process.env.STRIPE_WEBHOOK_SECRET||'',ADMIN=process.env.ADMIN_KEY||'';
 const F=process.env.DATA_FILE||path.join(__dirname,'data.json');

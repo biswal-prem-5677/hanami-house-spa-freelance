@@ -1,1 +1,1 @@
-{"name":"hanami-house-spa","version":"1.0.0","private":true,"description":"Hanami House Spa landing site and booking backend","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
+{"name":"hanami-house-spa","version":"1.0.0","private":true,"author":"Prem Biswal","description":"Hanami House Spa landing site and booking backend","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}

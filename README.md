@@ -1,5 +1,7 @@
 # Hanami House Spa
 
+Designed and built by Prem Biswal ([github.com/biswal-prem-5677](https://github.com/biswal-prem-5677)).
+
 Cherry blossom day spa and med spa site with a working booking backend. Demo business: all names, prices and reviews are fictional.
 
 ## Run it

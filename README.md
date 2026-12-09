@@ -28,3 +28,6 @@ For motion, animate the hero still with an image-to-video tool (5 to 8 seconds, 
 
 ## Deploy the backend
 The included Dockerfile runs on Render, Railway or Fly.io. Set `BASE_URL` to your public URL plus `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` and `ADMIN_KEY`, and mount a persistent disk at `/data` with `DATA_FILE=/data/data.json` so accounts and bookings survive restarts. Add the Stripe webhook `https://YOUR-DOMAIN/api/stripe/webhook` for the `checkout.session.completed` event.
+
+## Tests
+`tests/e2e.py` clicks through every control in a real browser (booking steps, cart, sign up and sign in, all dialogs and their close buttons, reviews, FAQ, rails, sound toggle, concierge). Run it with `pip install playwright && playwright install chromium && python3 tests/e2e.py`.

@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/hanami-house-spa-freelance/main/assets/banner.svg" alt="Hanami House Spa" width="100%"/></p>
+
 # Hanami House Spa
 
 Designed and built by Prem Biswal ([github.com/biswal-prem-5677](https://github.com/biswal-prem-5677)).
